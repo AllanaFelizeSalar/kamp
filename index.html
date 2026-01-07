@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamp Craft Coffee & Roastery | Premium Artisan Coffee</title>
+    <meta name="description"
+        content="Kamp Craft Coffee & Roastery - Experience handcrafted specialty coffee, delicious pastries, and a warm atmosphere. Visit us for the perfect brew.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/profile.jpg" alt="Kamp Craft Coffee & Roastery" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Kamp Craft</span>
+                <span class="title-line accent">Coffee & Roastery</span>
+            </h1>
+            <p class="hero-description">
+                Hand-roasted beans, carefully crafted drinks, and a warm atmosphere await you at Kamp.
+                Every cup tells a story of passion and precision.
+            </p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🫘</div>
+                    <h3>Fresh Roasted</h3>
+                    <p>Beans roasted in-house weekly for maximum freshness and flavor</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Craft Drinks</h3>
+                    <p>Signature beverages crafted with care by skilled baristas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥐</div>
+                    <h3>Fresh Pastries</h3>
+                    <p>Delicious savory and sweet treats baked fresh daily</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Cozy Vibes</h3>
+                    <p>A warm, welcoming space perfect for work or relaxation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Menu</span>
+                <h2 class="section-title">Crafted With <span>Love</span></h2>
+                <p class="section-description">From classic espresso-based drinks to our signature craft creations,
+                    every beverage is made with precision and passion.</p>
+            </div>
+
+            <!-- Menu Categories Navigation -->
+            <div class="menu-nav">
+                <button class="menu-tab active" data-category="all">All</button>
+                <button class="menu-tab" data-category="classic">Classic</button>
+                <button class="menu-tab" data-category="craft">Craft</button>
+                <button class="menu-tab" data-category="non-coffee">Non-Coffee</button>
+                <button class="menu-tab" data-category="savory">Savory</button>
+                <button class="menu-tab" data-category="sweet">Sweet</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-grid">
+                <!-- Classic Drinks -->
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Espresso</h3>
+                            <span class="price">₱130</span>
+                        </div>
+                        <p class="menu-item-tags">hot</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Long Black | Aerocano</h3>
+                            <span class="price">₱130</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Cortado</h3>
+                            <span class="price">₱150</span>
+                        </div>
+                        <p class="menu-item-tags">hot</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Flat White</h3>
+                            <span class="price">₱170</span>
+                        </div>
+                        <p class="menu-item-tags">hot</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Latte</h3>
+                            <span class="price">₱170</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Cappuccino</h3>
+                            <span class="price">₱170</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mocha</h3>
+                            <span class="price">₱190</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <!-- Craft Drinks -->
+                <div class="menu-item featured" data-category="craft">
+                    <div class="featured-badge">Popular</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Valencia Latte</h3>
+                            <span class="price">₱180</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="craft">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Maple Latte</h3>
+                            <span class="price">₱190</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="craft">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Honey Oat Latte</h3>
+                            <span class="price">₱190</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="craft">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Salted Cream Latte</h3>
+                            <span class="price">₱190</span>
+                        </div>
+                        <p class="menu-item-tags">iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="craft">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>C & T</h3>
+                            <span class="price">₱190</span>
+                        </div>
+                        <p class="menu-item-tags">iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item featured" data-category="craft">
+                    <div class="featured-badge">Signature</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>The Kamp Special</h3>
+                            <span class="price">₱200</span>
+                        </div>
+                        <p class="menu-item-tags">iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <!-- Non-Coffee -->
+                <div class="menu-item" data-category="non-coffee">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Kamp Choco</h3>
+                            <span class="price">₱160</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="non-coffee">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Matcha Latte</h3>
+                            <span class="price">₱160</span>
+                        </div>
+                        <p class="menu-item-tags">hot | iced</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <!-- Savory -->
+                <div class="menu-item" data-category="savory">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Ham & Cheese Focaccia</h3>
+                            <span class="price">₱150</span>
+                        </div>
+                        <p class="menu-item-description">smoked ham, cheddar, garlic mayo, & house-made focaccia</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="savory">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>BLT Panuozzo</h3>
+                            <span class="price">₱180</span>
+                        </div>
+                        <p class="menu-item-description">crispy bacon, fresh lettuce & tomato, garlic mayo, pizza dough
+                            bread</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <!-- Sweet -->
+                <div class="menu-item featured" data-category="sweet">
+                    <div class="featured-badge">Best Seller</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tiramisu</h3>
+                            <span class="price">₱180</span>
+                        </div>
+                        <p class="menu-item-description">espresso-soaked sponge, mascarpone cream, cocoa dusting</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="sweet">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mini-Cakes</h3>
+                            <span class="price">₱65</span>
+                        </div>
+                        <p class="menu-item-description">lemon custaroon, carrot cinnamon, camote cheesecake</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="sweet">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Banana Mini-Loaf</h3>
+                            <span class="price">₱70</span>
+                        </div>
+                        <p class="menu-item-description">banana, chia seeds, chocolate, brown sugar</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+
+                <div class="menu-item" data-category="sweet">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Ube Brownie</h3>
+                            <span class="price">₱135</span>
+                        </div>
+                        <p class="menu-item-description">ube halaya, cocoa, brown sugar, melted butter blend</p>
+                    </div>
+                    <div class="menu-item-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-badge">Our Story</span>
+                    <h2 class="section-title">Crafting <span>Moments</span> One Cup at a Time</h2>
+                    <p>At Kamp Craft Coffee & Roastery, we believe that great coffee is more than just a beverage—it's
+                        an experience. Our journey began with a simple passion: to bring artisanal, freshly roasted
+                        coffee to our community.</p>
+                    <p>Every bean is carefully selected and roasted in-house to bring out its unique character. Our
+                        skilled baristas craft each drink with precision and care, ensuring that every sip tells a story
+                        of quality and dedication.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">243+</span>
+                            <span class="stat-label">Happy Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Signature Drinks</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Fresh Roasted</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <div class="coffee-steam">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="coffee-cup"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Visit Us</span>
+                <h2 class="section-title">Come <span>Experience</span> Kamp</h2>
+                <p class="section-description">We'd love to see you! Drop by for your daily dose of artisan coffee and
+                    good vibes.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Visit our cozy roastery<br>for the best coffee experience</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Hours</h3>
+                    <p>Open Daily<br>8:00 AM - 8:00 PM</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Follow Us</h3>
+                    <p>@kampcraftcoffee<br>on social media</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <span class="logo-text">kamp</span>
+                        <span class="logo-sub">Craft Coffee<br>and Roastery</span>
+                    </div>
+                </div>
+                <p class="footer-tagline">Crafting moments, one cup at a time.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kamp Craft Coffee & Roastery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
